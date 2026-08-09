@@ -159,4 +159,6 @@ test('Verify complete e-commerce purchase flow', async ({ page }) => {
         page.getByText('Thank you for your order!')
     ).toBeVisible();
 
+    expect(true).toBe(false);
+
 });
