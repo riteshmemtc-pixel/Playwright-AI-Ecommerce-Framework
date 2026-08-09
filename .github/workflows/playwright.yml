@@ -35,3 +35,5 @@ jobs:
         with:
           name: playwright-report
           path: playwright-report/
+
+          # Playwright report is uploaded as a CI artifact
